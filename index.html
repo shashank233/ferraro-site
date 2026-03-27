@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sukray — The Art of Chocolate</title>
+  <meta name="description" content="Sukray — Where every chocolate tells a story. Experience the finest craftsmanship in premium artisanal chocolate." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════ NAVIGATION ═══════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-text">SUKRAY</span>
+      <span class="logo-sub">EST. 1946</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#story">Our Story</a></li>
+      <li><a href="#craft">The Craft</a></li>
+      <li><a href="#collection">Collection</a></li>
+      <li><a href="#heritage">Heritage</a></li>
+    </ul>
+    <button class="nav-cta" id="nav-cta-btn">Discover Now</button>
+  </nav>
+
+  <!-- ═══════════════════════ HERO — SCROLL SEQUENCE ═══════════════════════ -->
+  <section id="hero">
+    <div class="hero-sticky">
+      <canvas id="sequence-canvas"></canvas>
+
+      <!-- Layered hero text revealed in stages -->
+      <div class="hero-overlay">
+        <div class="hero-content" id="hero-content-1">
+          <p class="hero-eyebrow">A Journey Begins</p>
+          <h1 class="hero-title">Born from <em>Passion</em></h1>
+          <p class="hero-subtitle">Where dark cacao meets golden light</p>
+        </div>
+
+        <div class="hero-content" id="hero-content-2">
+          <p class="hero-eyebrow">The Transformation</p>
+          <h1 class="hero-title">Crafted with <em>Purpose</em></h1>
+          <p class="hero-subtitle">Every curve. Every layer. Every heartbeat.</p>
+        </div>
+
+        <div class="hero-content" id="hero-content-3">
+          <p class="hero-eyebrow">The Reveal</p>
+          <h1 class="hero-title">Pure <em>Perfection</em></h1>
+          <p class="hero-subtitle">Sukray — The art of chocolate, perfected.</p>
+          <a href="#collection" class="hero-btn">Explore the Collection</a>
+        </div>
+
+        <div class="scroll-indicator" id="scroll-indicator">
+          <span>Scroll to begin</span>
+          <div class="scroll-arrow">
+            <div class="scroll-line"></div>
+            <svg viewBox="0 0 12 8" width="12"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ STORY SECTION ═══════════════════════ -->
+  <section id="story" class="section-story">
+    <div class="story-container">
+      <div class="story-media">
+        <div class="story-img-frame">
+          <img src="sequence/ezgif-frame-060.jpg" alt="Chocolate craftsmanship" class="story-img" />
+          <div class="story-img-badge">Since 1946</div>
+        </div>
+      </div>
+      <div class="story-text">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title">A Legacy Written<br/><em>in Chocolate</em></h2>
+        <p class="story-body">In the rolling hills of Piedmont, Italy, a dream was born — to craft chocolate so pure, so alive, it would transcend mere confection and become an experience of the soul.</p>
+        <p class="story-body">Sukray began with a humble workshop, a family's hands, and an obsession with perfection that has never wavered across eight decades of artisanal craft.</p>
+        <div class="story-stats">
+          <div class="stat">
+            <span class="stat-num">80<em>+</em></span>
+            <span class="stat-label">Years of Mastery</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">47</span>
+            <span class="stat-label">Countries Served</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">12</span>
+            <span class="stat-label">Awards Won</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CRAFT SECTION ═══════════════════════ -->
+  <section id="craft" class="section-craft">
+    <div class="craft-header">
+      <span class="section-label light">The Craft</span>
+      <h2 class="section-title light">Where Science Meets<br/><em>Sensory Poetry</em></h2>
+    </div>
+    <div class="craft-steps">
+      <div class="craft-step" data-step="01">
+        <div class="craft-step-img">
+          <img src="sequence/ezgif-frame-001.jpg" alt="Sourcing cacao" />
+        </div>
+        <div class="craft-step-text">
+          <span class="step-num">01</span>
+          <h3>The Source</h3>
+          <p>We travel to the world's finest cacao regions — Venezuela, Madagascar, Ecuador — to hand-select beans at peak harvest.</p>
+        </div>
+      </div>
+      <div class="craft-step reverse" data-step="02">
+        <div class="craft-step-img">
+          <img src="sequence/ezgif-frame-080.jpg" alt="Roasting process" />
+        </div>
+        <div class="craft-step-text">
+          <span class="step-num">02</span>
+          <h3>The Roast</h3>
+          <p>Slow-roasted at precise temperatures for 72 hours, our beans develop a complexity of flavor that cannot be rushed or replicated.</p>
+        </div>
+      </div>
+      <div class="craft-step" data-step="03">
+        <div class="craft-step-img">
+          <img src="sequence/ezgif-frame-160.jpg" alt="The conching" />
+        </div>
+        <div class="craft-step-text">
+          <span class="step-num">03</span>
+          <h3>The Conch</h3>
+          <p>Stone-ground and conched for days, the chocolate paste achieves a silkiness that melts at body temperature — exactly as nature intended.</p>
+        </div>
+      </div>
+      <div class="craft-step reverse" data-step="04">
+        <div class="craft-step-img">
+          <img src="sequence/ezgif-frame-220.jpg" alt="Final creation" />
+        </div>
+        <div class="craft-step-text">
+          <span class="step-num">04</span>
+          <h3>The Creation</h3>
+          <p>Master chocolatiers shape, coat, and finish each piece by hand. No two are identical. Every one is extraordinary.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ PARALLAX QUOTE ═══════════════════════ -->
+  <section class="section-quote">
+    <div class="quote-bg">
+      <img src="sequence/ezgif-frame-120.jpg" alt="Chocolate texture" class="quote-bg-img" />
+      <div class="quote-bg-overlay"></div>
+    </div>
+    <div class="quote-content">
+      <svg class="quote-mark" viewBox="0 0 60 50" width="60"><path d="M12 0C5.4 0 0 5.4 0 12v14h14V12h-8C6 12 6 6 12 6V0zm34 0c-6.6 0-12 5.4-12 12v14h14V12h-8C40 12 40 6 46 6V0z" fill="currentColor" opacity="0.3"/></svg>
+      <blockquote>
+        "Chocolate is not food.<br/>It is a <em>feeling</em> — the warmth of<br/>memory, the rush of joy, the slow<br/>surrender to something beautiful."
+      </blockquote>
+      <cite>— Giovanni Sukray, Founder</cite>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ COLLECTION ═══════════════════════ -->
+  <section id="collection" class="section-collection">
+    <div class="collection-header">
+      <span class="section-label">The Collection</span>
+      <h2 class="section-title">Curated for<br/><em>Connoisseurs</em></h2>
+      <p class="collection-intro">Each piece in our collection is a world unto itself — a narrative of ingredients, technique, and emotion.</p>
+    </div>
+    <div class="collection-grid">
+      <div class="product-card" id="product-noir">
+        <div class="product-img-wrap">
+          <img src="sequence/ezgif-frame-030.jpg" alt="Noir Collection" />
+          <div class="product-overlay">
+            <button class="product-btn">Discover</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-tag">Dark Chocolate</span>
+          <h3 class="product-name">Noir de Cacao</h3>
+          <p class="product-desc">85% Venezuelan cacao. Intense, bittersweet, unforgettable.</p>
+          <div class="product-footer">
+            <span class="product-price">₹ 2,400</span>
+            <span class="product-weight">200g</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card featured" id="product-oro">
+        <div class="product-img-wrap">
+          <img src="sequence/ezgif-frame-120.jpg" alt="Oro Bianco Collection" />
+          <div class="product-overlay">
+            <button class="product-btn">Discover</button>
+          </div>
+        </div>
+        <div class="product-badge">Signature</div>
+        <div class="product-info">
+          <span class="product-tag">White Chocolate</span>
+          <h3 class="product-name">Oro Bianco</h3>
+          <p class="product-desc">Pure cacao butter, vanilla de Madagascar, floral notes.</p>
+          <div class="product-footer">
+            <span class="product-price">₹ 3,200</span>
+            <span class="product-weight">180g</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" id="product-rosso">
+        <div class="product-img-wrap">
+          <img src="sequence/ezgif-frame-200.jpg" alt="Rosso Collection" />
+          <div class="product-overlay">
+            <button class="product-btn">Discover</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-tag">Ruby Chocolate</span>
+          <h3 class="product-name">Rosso Raro</h3>
+          <p class="product-desc">Naturally ruby cacao — fruity, tangy, visually stunning.</p>
+          <div class="product-footer">
+            <span class="product-price">₹ 2,800</span>
+            <span class="product-weight">150g</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" id="product-latte">
+        <div class="product-img-wrap">
+          <img src="sequence/ezgif-frame-040.jpg" alt="Latte Collection" />
+          <div class="product-overlay">
+            <button class="product-btn">Discover</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-tag">Milk Chocolate</span>
+          <h3 class="product-name">Latte Segreto</h3>
+          <p class="product-desc">Creamy Alpine milk, caramel undertones, pure comfort.</p>
+          <div class="product-footer">
+            <span class="product-price">₹ 1,900</span>
+            <span class="product-weight">220g</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ HERITAGE TIMELINE ═══════════════════════ -->
+  <section id="heritage" class="section-heritage">
+    <div class="heritage-header">
+      <span class="section-label light">Heritage</span>
+      <h2 class="section-title light">Eight Decades of<br/><em>Chocolate History</em></h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item" data-year="1946">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-year">1946</span>
+          <h4>The First Workshop</h4>
+          <p>Giovanni Sukray opens a tiny chocolate atelier in Alba, Piedmont, with just three employees and an iron cauldron.</p>
+        </div>
+      </div>
+      <div class="timeline-item" data-year="1963">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-year">1963</span>
+          <h4>The Golden Recipe</h4>
+          <p>After 17 years of refinement, the original Sukray recipe is perfected — a formula still used unchanged today.</p>
+        </div>
+      </div>
+      <div class="timeline-item" data-year="1981">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-year">1981</span>
+          <h4>International Recognition</h4>
+          <p>First export to France and Switzerland. Sukray wins its first international gold medal at the Paris Salon du Chocolat.</p>
+        </div>
+      </div>
+      <div class="timeline-item" data-year="2005">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-year">2005</span>
+          <h4>Sustainable Sourcing</h4>
+          <p>Sukray establishes direct trade relationships with cacao farmers, guaranteeing fair wages and sustainable agriculture.</p>
+        </div>
+      </div>
+      <div class="timeline-item" data-year="2024">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-year">2024</span>
+          <h4>The Next Chapter</h4>
+          <p>Sukray launches its first global luxury collection — 47 countries, one story, infinite pleasure.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ NEWSLETTER ═══════════════════════ -->
+  <section class="section-newsletter">
+    <div class="newsletter-inner">
+      <div class="newsletter-decoration"></div>
+      <span class="section-label">Join the Circle</span>
+      <h2 class="newsletter-title">Taste the<br/><em>Experience First</em></h2>
+      <p class="newsletter-sub">Our finest creations, seasonal stories, and exclusive invitations — delivered to those who truly appreciate chocolate.</p>
+      <form class="newsletter-form" id="newsletter-form">
+        <input type="email" id="newsletter-email" placeholder="Your email address" required />
+        <button type="submit" id="newsletter-submit">Join</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">SUKRAY</div>
+        <p class="footer-tagline">The Art of Chocolate — Since 1946</p>
+        <div class="footer-socials">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="18" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Pinterest">
+            <svg viewBox="0 0 24 24" width="18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.22-5.17 1.22-5.17s-.31-.62-.31-1.55c0-1.45.84-2.54 1.89-2.54.89 0 1.32.67 1.32 1.47 0 .9-.57 2.24-.87 3.49-.25 1.04.52 1.89 1.54 1.89 1.85 0 3.09-2.36 3.09-5.16 0-2.13-1.44-3.62-3.5-3.62-2.38 0-3.78 1.79-3.78 3.64 0 .72.28 1.49.62 1.91.07.08.08.15.06.23-.06.26-.21.87-.24.99-.04.16-.13.19-.3.11-1.12-.52-1.82-2.17-1.82-3.49 0-2.84 2.06-5.45 5.94-5.45 3.12 0 5.55 2.22 5.55 5.19 0 3.1-1.95 5.59-4.65 5.59-.91 0-1.76-.47-2.05-1.03l-.56 2.08c-.2.78-.75 1.75-1.12 2.34.85.26 1.74.4 2.67.4 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links-group">
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#craft">The Craft</a></li>
+          <li><a href="#collection">Collection</a></li>
+          <li><a href="#heritage">Heritage</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="#">Visit Us</a></li>
+          <li><a href="#">Wholesale</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h5>Legal</h5>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Sukray Chocolate. All rights reserved. Crafted with love in Piedmont, Italy.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
